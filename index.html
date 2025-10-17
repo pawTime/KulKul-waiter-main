@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+
+    <title>EWaiter POS - Kulkul Restaurant & Bar</title>
+    <meta
+      name="description"
+      content="Independent QR-based ordering system for Kulkul Restaurant & Bar with real-time dashboard and auto-print functionality" />
+    <meta name="author" content="DKPH" />
+
+    <!-- =================== FAVICONS & PWA =================== -->
+    <!-- taruh file-file ini di /public/ -->
+    <link rel="icon" href="/images-removebg-preview.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/web-app-manifest-512x512-removebg-preview.png" sizes="16x16" type="image/png" />
+    <link rel="icon" href="/web-app-manifest-512x512-removebg-preview.png" />
+    <link rel="apple-touch-icon" href="/web-app-manifest-512x512-removebg-preview.png" sizes="180x180" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#0ea5e9" />
+
+    <!-- =================== SOCIAL PREVIEW =================== -->
+    <!-- 1) ABSOLUTE URL (disarankan untuk OG/Twitter agar bisa di-scrape) -->
+    <!-- Ganti URL ini ke domain produksi milikmu + file yang kamu inginkan -->
+    <meta property="og:title" content="EWaiter POS - Kulkul Restaurant & Bar" />
+    <meta
+      property="og:description"
+      content="Independent QR-based ordering system with real-time dashboard" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-domain.com/" />
+    <meta
+      property="og:image"
+      content="https://your-domain.com/og/ewaiter-social-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@your_twitter" />
+    <meta
+      name="twitter:image"
+      content="https://your-domain.com/og/ewaiter-social-card.png" />
+
+    <!-- 2) FALLBACK RELATIVE (optional, untuk preview lokal/dev) -->
+    <!-- Simpan gambar fallback ini di /public/og/ewaiter-social-card.png -->
+    <!-- Catatan: sebagian crawler butuh absolute URL, jadi tetap sediakan yang absolute di atas -->
+    <meta name="image" content="/og/ewaiter-social-card.png" />
+
+    <!-- (Opsional) Preload font/logo agar cepat tampil -->
+    <!-- <link rel="preload" as="image" href="/logo.svg" /> -->
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
